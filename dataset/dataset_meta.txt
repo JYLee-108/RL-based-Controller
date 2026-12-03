@@ -1,0 +1,17 @@
+backend: PSS/E 33
+state order: delta, w, Eqp, psi1d, Edp, psi2q, VR, Efd, xF, x1, x2
+raw PSS/E order: GEN_0, GEN_1, GEN_2, GEN_3, GEN_4, GEN_5, EXC_0, EXC_1, EXC_2, EXC_3, GOV_0, GOV_1
+info fields: type, pair_id, pert_type, pert_amp, pert_dur, t_branch, lqr_id, noise_std, k_destab, phi_destab, seed, n_steps
+type codes: {'branch_stab': 0, 'proper': 2, 'random': 4, 'branch_destab': 1, 'free': 3}
+control step: 0.033333 s, steps per episode: 900
+u_max: 0.1 (machine base), ALPHA: 0.1, perturbation mode: pulse
+PSS/E GREF increment = R * u = 0.05 * u (u, P_ref pulses in pu power)
+x*: 1.399624, 1.000000, 0.939386, 0.889231, 0.555399, -0.600189, 0.101434, 2.092958, 0.020930, 0.900000, 0.900000
+Vref: 1.047754, Pref: 0.9000
+reference Lyapunov scale: [0.1, 0.005, 0.05, 0.05, 0.05, 0.05, 0.1, 0.1, 0.01, 0.05, 0.05]
+LQR 0 weights (1.0, 100.0): K = -1.0926, 35.257, -1.4493, 0.27334, 0.75849, -0.71712, -0.0050712, -0.0037028, -1.7729, 3.9047, -1.9684
+LQR 1 weights (10.0, 1000.0): K = -1.0978, 135.72, -3.3512, -0.30645, 1.1286, -1.0833, -0.0081981, -0.012585, -2.4442, 8.8776, -4.5393
+LQR 2 weights (100.0, 10000.0): K = 2.2488, 459.03, -7.0758, -2.2217, 1.1668, -1.3608, -0.011842, -0.029721, -1.4728, 17.561, -8.9246
+destabilizing feedback: phi = 5.2796 rad, w_em = 8.4420 rad/s
+PSS/E map: {'GOV': [('x1', 0, 1.0), ('x2', 1, -1.3333333333333333)], 'GEN': [('Eqp', 0, 1.0), ('Edp', 1, 1.0), ('psi1d', 2, 1.0), ('psi2q', 3, -1.0), ('w', 4, 1.0), ('delta', 5, 1.0)], 'EXC': [('VR', 1, 1.0), ('Efd', 2, 1.0), ('xF', 3, 1.0)]}
+model parameters: [('D', 0.0), ('Dt', 0.1), ('E1', 3.1), ('E2', 2.3), ('H', 2.5), ('KA', 400.0), ('KE', -0.0074), ('KF', 0.01), ('P_MW', 900.0), ('R', 0.05), ('Re', 0.0), ('S10', 0.0), ('S12', 0.0), ('SE1', 0.33), ('SE2', 0.1), ('SWITCH', 0.0), ('T1', 1.0), ('T2', 1.5), ('T3', 0.75), ('TA', 0.06), ('TE', 0.1), ('TF', 1.0), ('TR', 0.0), ('Tddo', 0.05), ('Tdo', 7.0), ('Tqo', 0.7), ('Tqqo', 0.035), ('VMAX', 1.0), ('VMIN', 0.0), ('VRMAX', 1.0), ('VRMIN', -0.9), ('Vinf', 1.0), ('Vt0', 1.0475), ('W0', 1.0), ('Xd', 1.5), ('Xdp', 0.12), ('Xe', 0.08), ('Xl', 0.06), ('Xpp', 0.08), ('Xq', 1.4), ('Xqp', 0.16), ('delt', 0.008333333333333333), ('fbase', 60.0), ('mbase', 1000.0), ('sat_form', 'quadratic'), ('sbase', 100.0), ('steps_per_ctrl', 4), ('umax', 0.1), ('use_limits', False), ('vbase_kv', 345.0)]
