@@ -26,7 +26,6 @@ from __future__ import division, print_function
 import os
 import sys
 import math
-import psspy
 
 # ======================================================================
 # [REVISED 2026-11-30] USER SETTINGS -- edit here
@@ -51,6 +50,7 @@ INF_ZX = 0.01            # on INF_MBASE -> 1e-5 pu on 100 MVA
 # ======================================================================
 
 from smib_model import SMIBModel   # [REVISED 2026-11-30] moved below the settings block
+
 
 
 # ----------------------------------------------------------------------
