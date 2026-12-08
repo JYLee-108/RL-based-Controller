@@ -41,7 +41,7 @@ python train_cql_lyap_nstep_eval.py
   기존 run 폴더를 지정하면 그 안의 file을 덮어씁니다.
 
 
-### 3.2 Option
+### 2.1 Option
 
 | Option | 의미 |
 |---|---|
@@ -60,7 +60,7 @@ python train_cql_lyap_nstep_eval.py --steps 2000 --cpu --no-seed-eval    # 동�
 python train_cql_lyap_nstep_eval.py --cuda                                # GPU로 전체 training
 ```
 
-### 3.3 학습한 run 전체 evaluation (`--eval-only`)
+### 3 학습한 run 전체 evaluation (`--eval-only`)
 
 Training으로 만든 run 폴더 (`checkpoints/`와 `train_log.csv`가 있는 폴더)를 다시 평가할 때 씁니다.
 
@@ -78,7 +78,7 @@ python train_cql_lyap_nstep_eval.py --eval-only --run-dir runs/run_nstep_002 --w
   - 저장된 모든 checkpoint (seed 10개)
 - Seed별로 평균을 낸 뒤, seed 간 mean과 95 % confidence interval을 계산합니다.
 
-### 3.4 Best model (`actor_015000.pt`, `critic_015000.pt`) evaluation
+### 3.1 Best model (`actor_015000.pt`, `critic_015000.pt`) evaluation
 
 아래 script를 `eval_checkpoint.py`로 저장하고 최상위 폴더에서 실행합니다 (`python eval_checkpoint.py`).
 `dataset/`이 필요합니다 (validation start state를 training과 같은 방식으로 다시 뽑기 위해).
@@ -133,7 +133,7 @@ for k in ('reach', 'stay', 't_reach', 'final_err', 'max_angle', 'filt', 'chatter
 - `torch.set_num_threads(1)`은 `--eval-only`와 같은 결과를 내기 위한 것입니다.
   Ω 안의 bang-bang 구간은 수치 오차에 민감해서, thread 수가 다르면 `chatter`가 조금 달라질 수 있습니다.
 
-### 3.5 Output
+### 3.2 Output
 
 Run 폴더 (`runs/run_nstep_001/` 등):
 
